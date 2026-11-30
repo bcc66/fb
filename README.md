@@ -16,7 +16,7 @@
 | 线路名称 | 接入地址 (点击进入) | 域名标识 | 状态 |
 | :--- | :--- | :--- | :--- |
 | **推荐线路 A** | [立即进入](https://m.xingqu14.top) | `m.xingqu14.top` | ✅ 正常 |
-| **推荐线路 B** | [立即进入](https://m.xingqu13.top) | `m.xingqu13.top` | ✅ 正常 |
+| **推荐线路 B** | [立即进入](https://m.xingqu50.top) | `m.xingqu50.top` | ✅ 正常 |
 | **推荐线路 C** | [立即进入](https://m.xingqu15.top) | `m.xingqu15.top` | ✅ 正常 |
 | **推荐线路 D** | [立即进入](https://m.xxxdd10.top) | `m.xxxdd10.top` | ✅ 正常 |
 | **推荐线路 E** | [立即进入](https://m.xingqu16.top) | `m.xingqu16.top` | ✅ 正常 |
