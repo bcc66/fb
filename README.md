@@ -21,7 +21,7 @@
 | **推荐线路 D** | [立即进入](https://m.xxxdd10.top) | `m.xxxdd10.top` | ✅ 正常 |
 | **推荐线路 E** | [立即进入](https://m.xingqu16.top) | `m.xingqu16.top` | ✅ 正常 |
 | **推荐线路 F** | [立即进入](https://m.xxxdd2.top) | `m.xxxdd2.top` | ✅ 正常 |
-| **推荐线路 G** | [立即进入](https://m.xingqu17.top) | `m.xingqu17.top` | ✅ 正常 |
+| **推荐线路 G** | [立即进入](https://m.xingqu52.top) | `m.xingqu52.top` | ✅ 正常 |
 
 ---
 
